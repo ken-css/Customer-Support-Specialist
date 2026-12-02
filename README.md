@@ -73,7 +73,7 @@ Supported B2B SaaS customers by managing frontline support operations, investiga
 - Created 15+ help centre articles and troubleshooting playbooks.
 - Contributed to a 16% reduction in repetitive Tier 1 support requests.
 
-(https://github.com/ken-css/Customer-Support-Specialist/commit/a5bfd8032ab2189493185bbd7e36e2fc101ad881)
+![ZENDESK – CUSTOMER SUPPORT & TICKET MANAGEMENT](https://github.com/ken-css/Customer-Support-Specialist/commit/a5bfd8032ab2189493185bbd7e36e2fc101ad881)
 
 ---
 
